@@ -1,0 +1,405 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-image: url('https://images.unsplash.com/photo-1602432980991-5e2f2eac7204?q=80&w=1026&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+background-repeat: no-repeat; 
+  
+     background-size: 100% 630px;  
+     background-attachment: fixed; 
+    
+    
+}
+nav {
+    background-color:blur rgba(0, 0, 0, 0.8);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav-links {
+    display: flex;
+    gap: 0px;
+    
+}
+nav a {
+    
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+    list-style: none;
+    color: rgb(255, 255, 255);
+}
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    color:rgb(24, 22, 22);
+}
+nav h3 {
+    color: #f6f2f2;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+hr {
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+    margin-left: 150px;
+}
+header {
+    color: #f6f2f2;
+    margin-top: 10px;
+}
+header h1 {
+    font-size: 2.5em;
+    margin-left: 150px;
+
+}
+header p {
+    font-size: 1.2em;
+    margin-left: 150px;
+    margin-top: 10px;
+    color: #d1c8c8;
+}
+header a {
+    color: #fdfafa;
+    text-decoration: none;
+    font-weight: bold;
+     margin-left: 150px
+}
+    
+
+main {
+    background-color: #fff;
+    padding-right: 40px;
+    /* background-size: 100% 100%; */
+    /* width: 100%;*/
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.head {
+    text-align: center;
+    font-size: 2em;
+    color: #f6f2f2;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: red;
+    padding: 10px;
+    border: 2px solid #f6f2f2;
+    width: 50%;
+    margin-left:400px;
+    border-radius: 7px;
+    
+}
+
+
+
+.card {
+    background-color: #f9f9f9;
+    box-shadow: 2px 2px 2px 5px rgba(101, 98, 98, 0.1);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 4px 8px rgba(101, 98, 98, 0.2);
+}
+.about-us {
+    
+    margin-left: 40px;
+    width: 50%;
+    padding-left: 70px;
+}
+.about-us img {
+    position:absolute;
+    border-radius: 8px;
+    top: 1100px;
+    left: 900px;
+}
+.about-us h2 {
+    font-size: 1.5em;
+    color: #333;
+    text-align: center;
+}
+.about-us p {
+    font-size: 1.2em;
+    color: #666;
+    line-height: 1.5;
+    
+}
+.about-us a {
+    color: #007bff;
+    text-decoration: none;
+}
+.about-us a:hover {
+    text-decoration: underline;
+    color: red;
+}
+
+.travel-packages {
+    height: 1750px;
+    width: 100%;
+}
+.travel-packages h2 {
+    font-size: 2em;
+    color: #0f0e0e;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+    
+    width: 50%;
+    margin-left:400px;
+    
+    
+}
+.travel-packages p {
+    font-size: 1.2em;
+    color: #666;
+    line-height: 1.5;
+    text-align: center;
+    
+    margin-left: 75px;
+
+}
+
+.travel-packages a{
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    
+    margin-left: 60px;
+}
+
+.package1, .package2 {
+    
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 270px;
+    width: 700px;
+    margin-left: 100px;
+}
+.package1 img {
+
+    position: absolute;
+    top: 1630px;
+    left: 880px;
+}
+
+.package1 h2, .package2 h2 {
+    font-size: 1.5em;
+    color: #333;
+    
+}
+.package1 p, .package2 p {
+    font-size: 1.2em;
+    color: #666;
+    line-height: 3.5;
+}
+.package1 a, .package2 a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.package1 a:hover, .package2 a:hover {
+    text-decoration: underline;
+    color: red;
+}
+
+.package2 img {
+    position: absolute;
+    top: 10px;
+    right: 720px;
+}
+.package2 {
+    position: absolute;
+    top: 2400px;
+    right: 150px;
+}
+.our-services {
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+    margin-top: 10px;
+    margin: 0px;
+    padding-right: 105px;
+    height: 390px;
+    width: 95%;
+    background-color: #333;
+    color: #f6f2f2;
+   
+
+   
+    
+}
+.our-services h2 {
+    font-size: 2em;
+    margin:20px;
+    color: #f6f2f2;
+    align-items: center;
+    margin-left: 130px;
+    
+}
+
+.service{
+     display: grid;
+
+    grid-template-columns: repeat(3, 1fr) ;
+    align-items: center;
+    gap: 40px;
+   justify-content: center;
+   margin-left: 100px;
+
+   
+}
+
+
+    
+
+.tourist-places{
+    height:auto ;
+    width: 100%;
+    padding: 20px;
+}
+.tour{
+     display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 50% 50%;
+    
+}
+.places{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+
+}
+.quoates{
+    height: 500px;
+    width: 100%;
+    padding: 20px;
+    background-color: #f9f9f9;
+    
+
+}
+.tariff{
+    height: auto;
+    width: 50%;
+    margin: 20px;
+}
+
+.tariff a{
+    text-decoration: none;
+    text-shadow: #007bff;
+    color:red;
+
+}
+.quoate{
+    height: auto;
+    width: 500px;
+    padding: 30px;
+    position:absolute;
+    left:60%;
+    top:4020px;
+     background-color: #f9f9f9;
+    box-shadow: 2px 2px 2px 5px rgba(101, 98, 98, 0.1);
+    border: 2px solid #ddd;
+    border-radius: 8px;
+
+}
+.quoate h2{
+     
+    color: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.quoate label{
+    font-weight: bold;
+
+    margin-top: 10px;
+    margin-bottom: 5px;
+    
+
+    
+    
+}
+.quoate input{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    
+    
+}
+.quoate textarea{
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+     padding: 8px;
+     width: 100%;
+     
+     
+     
+     
+     
+
+    
+}
+.quoate button{
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.quoate button:hover{
+    background-color: darkblue;
+
+}
+
+
+footer{
+    
+    display: flex;
+    justify-content: space-around;
+    background-color: #333;
+     width: 100%;
+    height: 70px;
+    align-items: center;
+    color: #ddd;
+    
+
+}
+
+.social{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+    
+}
+.social a{
+    color: white;
+    text-decoration: none;
+}
+.social a:hover{
+    color:blue;
+}
+
+
